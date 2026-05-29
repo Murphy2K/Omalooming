@@ -2,6 +2,20 @@
 
 YouTube'i ja Spotify allalaadija käsurealt (`downloadercli.py`) või graafilise liidesega (`downloader.py`).
 
+## ⚠️ Vastutuse välistamine / Disclaimer
+
+### Eesti keeles
+See programm on loodud **ainult hariduslikul ja õppe-eesmärgil** (Educational Purpose Only). 
+* Kasutaja kohustub programmi kasutama **ainult oma isiklike või autoriõigustega kaitsmata (vabakasutuses) failide** allalaadimiseks.
+* Programmi autor **ei propageeri ega toeta piraatlust** ega autoriõiguste rikkumist. 
+* Kogu vastutus tarkvara kasutamise ja sellega allalaaditava sisu eest lasub täielikult lõppkasutajal.
+
+### In English
+This program is created **for educational purposes only**.
+* The user agrees to use this software **only for downloading personal media or content that is free of copyright (public domain)**.
+* The author **does not promote, encourage, or condone piracy** or copyright infringement.
+* Any responsibility for the use of this software and the content downloaded with it rests entirely with the end-user.
+
 ## Mida see programm teeb?
 
 - **YouTube**: laeb alla videoid või heli (mp3/mp4/m4a/wav)
