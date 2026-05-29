@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+vend/
+.env/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (shift-maestro)
+node_modules/
+
+# Generated files
+*.xlsx
+*.csv
+*.log
+ping_fail_log.txt
+speedtest_log.csv
+internet_speed_log.xlsx
+
+# Data
+timers.json

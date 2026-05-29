@@ -1,0 +1,24 @@
+Loo töögraafiku generaator. Kasuta neid reegleid:
+1. TÖÖTAJAD JA ROLLIDGRUPP 
+GRUPP A (Tööline 2, Tööline 1): Ainult päevad (P). Tööpäevadel (E-R) alati tööl. Mõlemal on kuus täpselt üks täis-nädalavahetus (L+P).
+GRUPP B (Tööline 3, Tööline 5, Tööline 4): Peamiselt ööd (Ö). Katavad kõik öövahetused ja vabad nädalavahetuse päevad, mis ei kuulu Grupile A.
+2. VAHTUSTE LOOGIKA JA KEELUD
+Katvus: Iga päev 1×P (12h) ja 1×Ö (12h) – 24/7.
+Pärast ööd (Ö): Järgmisel päeval päevasesse (P) tulek on rangelt keelatud.
+Töötaja võib tulla uuesti ööseks või ülejärgmisel päeval päeva.
+Rütm: Eelistatud on 2–3 vahetust järjest (maksimaalselt 4).
+Pärast tööperioodi peab olema 1–2 vaba päeva.
+3. TASAKAAL JA SOOVID
+Vabad soovid: Helerohelised lahtrid Excelis = keelatud vahetus. See on prioriteet nr 2.
+Tundide võrdsus: Kvartali lõpuks peavad kõigi tunnid olema tasakaalus (±12h), v.a puhkuse korral. 
+Algoritm eelistab alati töötajat, kellel on hetkel vähem tunde.
+4. PRIORITEETIDE JÄRJEKORD (Hierarhia)
+100% Katvus (päev ja öö täidetud).
+Vabade soovide täitmine.
+Keelatud mustrite vältimine (Ö → P üleminek).
+Tööperioodi rütm (2–3 päeva järjest).
+Rollide jälgimine (Tööline 2/Tööline 1 päeval, teised öösel).
+Nädalavahetuste jaotus.
+Tundide tasakaalustamine.
+
+Töötab järgmiselt: 1. Kasutaja valib kuu. 2. Kasutaja märgib kalendris töötajate vabad soovid. 3. AI genereerib graafiku ja arvutab tundide tasakaalu. 4. Võimalus eksportida tulemus Excelisse.
